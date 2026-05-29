@@ -1,0 +1,9 @@
+Flask==3.0.0
+Flask-CORS==4.0.0
+Flask-JWT-Extended==4.6.0
+bcrypt==4.1.1
+requests==2.31.0
+python-dotenv==1.0.0
+google-search-results==2.4.2
+google-genai==0.2.2
+
